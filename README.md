@@ -249,11 +249,11 @@ These modules demonstrate hands-on practice with essential Excel functions and d
 | Skill Category | Technologies & Techniques |
 |---|---|
 | Data Analysis | Microsoft Excel, Data Analysis |
-| Data Transformation | Power Query, M Language |
+| Data Transformation | Power Query|
 | Data Visualization | Dashboards, Charts, Slicers |
 | Spreadsheet Functions | IF, IFS, SUMIFS, COUNTIFS, XLOOKUP |
 | Financial Analysis | PMT, PV, FV, NPER, RATE |
-| Automation | VBA Macros |
+| Automation |Macros |
 | Reporting | KPI Tracking, Business Reporting |
 | Data Presentation | Conditional Formatting |
 
