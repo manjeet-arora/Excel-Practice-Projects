@@ -22,6 +22,7 @@ This repository demonstrates practical Excel skills, including data analysis, da
 | 11 | [Financial Function Practice](./Excel%20Analytics/Financial-Function-Practice/) | Financial Modeling |
 | 12 | [IF Practice](./Excel%20Analytics/IF-Practice/) | Logical Functions |
 | 13 | [Conditional Formatting](./Excel%20Analytics/Conditional-Formatting/) | Data Visualization & Formatting |
+| 14 | | [Personal Finance Dashboard](./Personal-Finance-Dashboard/) | Interactive dashboard for tracking income, expenses, savings and monthly spending patterns. |
 
 ---
 
@@ -181,6 +182,35 @@ An Excel-based tracker designed to organize applications, monitor progress, and 
 **Workbook:** [Download Application Tracker](./Excel%20Analytics/Tracker/application_tracker.xlsx)
 
 [View Folder →](./Excel%20Analytics/Tracker/)
+
+
+## 💰 Personal Finance Dashboard
+
+An interactive Microsoft Excel dashboard designed to help users monitor their financial activities, analyze spending patterns, and gain better visibility into their personal finances.
+
+### 🎯 Project Objectives
+- Track income and expenses.
+- Monitor monthly savings.
+- Analyze spending patterns.
+- Understand category-wise expenses.
+- Support better financial decision-making.
+
+### 🛠️ Tools & Techniques
+- Microsoft Excel
+- Pivot Tables
+- Excel Formulas
+- Charts & Visualizations
+
+### 📊 Key Features
+- Income and expense tracking
+- Monthly spending analysis
+- Savings overview
+- Expense category breakdown
+- Interactive financial reporting
+
+### Workbook
+🔗 [View Personal Finance Dashboard Project](./Personal-Finance-Dashboard/)
+
 
 ---
 
