@@ -297,4 +297,4 @@ It reflects continuous learning and practical application of spreadsheet-based d
 
 ---
 
-**Thank you for visiting my Excel Data Analytics Portfolio!**
+**Thank you for visiting my Excel Practice Projects!**
