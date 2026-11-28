@@ -1,4 +1,3 @@
-
 # 📊 Excel Data Analytics & Dashboard Portfolio
 
 A structured collection of Microsoft Excel dashboards, automated business forms, operational trackers, and hands-on formula and data transformation practice workbooks.
@@ -22,7 +21,7 @@ This repository demonstrates practical Excel skills, including data analysis, da
 | 11 | [Financial Function Practice](./Excel%20Analytics/Financial-Function-Practice/) | Financial Modeling |
 | 12 | [IF Practice](./Excel%20Analytics/IF-Practice/) | Logical Functions |
 | 13 | [Conditional Formatting](./Excel%20Analytics/Conditional-Formatting/) | Data Visualization & Formatting |
-| 14 | | [Personal Finance Dashboard](./Personal-Finance-Dashboard/) | Interactive dashboard for tracking income, expenses, savings and monthly spending patterns. |
+| 14 | [Personal Finance Dashboard](./Excel%20Analytics/Personal-Finance-Dashboard/) | Personal Finance & Expense Analysis |
 
 ---
 
@@ -147,9 +146,39 @@ An interactive dashboard designed to monitor daily sales performance and short-t
 
 ---
 
+### 8. Personal Finance Dashboard
+
+An interactive Microsoft Excel dashboard designed to help users monitor their financial activities, analyze spending patterns, and gain better visibility into their personal finances.
+
+**🎯 Project Objectives:**
+- Track income and expenses.
+- Monitor monthly savings.
+- Analyze spending patterns.
+- Understand category-wise expenses.
+- Support better financial decision-making.
+
+**🛠️ Tools & Techniques:**
+- Microsoft Excel
+- Pivot Tables
+- Excel Formulas
+- Charts & Visualizations
+
+**📊 Key Features:**
+- Income and expense tracking.
+- Monthly spending analysis.
+- Savings overview.
+- Expense category breakdown.
+- Interactive financial reporting.
+
+**📁 Project Files:**
+
+[View Personal Finance Dashboard Project →](./Excel%20Analytics/Personal-Finance-Dashboard/)
+
+---
+
 ## ⚙️ Excel Automation & Tracking
 
-### 8. Macros Order Form
+### 9. Macros Order Form
 
 An automated Excel order-entry application developed using VBA macros.
 
@@ -166,7 +195,7 @@ An automated Excel order-entry application developed using VBA macros.
 
 ---
 
-### 9. Application Tracker
+### 10. Application Tracker
 
 An Excel-based tracker designed to organize applications, monitor progress, and manage application statuses.
 
@@ -183,42 +212,13 @@ An Excel-based tracker designed to organize applications, monitor progress, and 
 
 [View Folder →](./Excel%20Analytics/Tracker/)
 
-
-## 💰 Personal Finance Dashboard
-
-An interactive Microsoft Excel dashboard designed to help users monitor their financial activities, analyze spending patterns, and gain better visibility into their personal finances.
-
-### 🎯 Project Objectives
-- Track income and expenses.
-- Monitor monthly savings.
-- Analyze spending patterns.
-- Understand category-wise expenses.
-- Support better financial decision-making.
-
-### 🛠️ Tools & Techniques
-- Microsoft Excel
-- Pivot Tables
-- Excel Formulas
-- Charts & Visualizations
-
-### 📊 Key Features
-- Income and expense tracking
-- Monthly spending analysis
-- Savings overview
-- Expense category breakdown
-- Interactive financial reporting
-
-### Workbook
-🔗 [View Personal Finance Dashboard Project](./Personal-Finance-Dashboard/)
-
-
 ---
 
 ## 🧮 Excel Skills & Practice Modules
 
 These modules demonstrate hands-on practice with essential Excel functions and data transformation techniques.
 
-### 10. Power Query
+### 11. Power Query
 
 **Purpose:**
 - Data extraction and cleaning.
@@ -232,7 +232,7 @@ These modules demonstrate hands-on practice with essential Excel functions and d
 
 ---
 
-### 11. Financial Function Practice
+### 12. Financial Function Practice
 
 **Purpose:**
 - Loan and payment calculations.
@@ -246,7 +246,7 @@ These modules demonstrate hands-on practice with essential Excel functions and d
 
 ---
 
-### 12. IF Practice
+### 13. IF Practice
 
 **Purpose:**
 - Conditional calculations.
@@ -260,7 +260,7 @@ These modules demonstrate hands-on practice with essential Excel functions and d
 
 ---
 
-### 13. Conditional Formatting
+### 14. Conditional Formatting
 
 **Purpose:**
 - Highlighting important data points.
@@ -279,11 +279,11 @@ These modules demonstrate hands-on practice with essential Excel functions and d
 | Skill Category | Technologies & Techniques |
 |---|---|
 | Data Analysis | Microsoft Excel, Data Analysis |
-| Data Transformation | Power Query|
+| Data Transformation | Power Query |
 | Data Visualization | Dashboards, Charts, Slicers |
 | Spreadsheet Functions | IF, IFS, SUMIFS, COUNTIFS, XLOOKUP |
 | Financial Analysis | PMT, PV, FV, NPER, RATE |
-| Automation |Macros |
+| Automation | Macros |
 | Reporting | KPI Tracking, Business Reporting |
 | Data Presentation | Conditional Formatting |
 
